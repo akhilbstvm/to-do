@@ -1,0 +1,13 @@
+
+.completed-task {
+    text-decoration: line-through;
+    color:  grey; 
+}
+
+
+
+
+.task-text {
+    word-break: break-word;
+    margin-right: 15px;
+}
